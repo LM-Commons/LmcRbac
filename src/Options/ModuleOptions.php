@@ -56,6 +56,9 @@ class ModuleOptions extends AbstractOptions
      */
     protected array $assertionManager = [];
 
+    /**
+     * @param array<string, TValue> $options
+     */
     public function __construct(array $options = [])
     {
         $this->__strictMode__ = false;

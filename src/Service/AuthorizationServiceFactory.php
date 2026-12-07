@@ -39,7 +39,6 @@ final class AuthorizationServiceFactory
      */
     public function __invoke(ContainerInterface $container): AuthorizationService
     {
-        /** @var ModuleOptions $moduleOptions */
         $moduleOptions = $container->get(ModuleOptions::class);
 
         return new AuthorizationService(
