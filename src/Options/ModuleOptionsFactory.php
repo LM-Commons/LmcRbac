@@ -29,6 +29,9 @@ final class ModuleOptionsFactory
             throw new ServiceNotCreatedException('No lmc_rbac config found.');
         }
 
-        return new ModuleOptions($config['lmc_rbac']);
+        /** @var array<string, mixed> $options */
+        $options = $config['lmc_rbac'];
+
+        return new ModuleOptions($options);
     }
 }

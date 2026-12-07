@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<files psalm-version="7.16.0@708bf98874d359acbdcedb84f8624e9ec215867d">
+<files psalm-version="7.30.0@a674b6340e8dc91bd0a9d0a29d09c82345c7ea98">
   <file src="src/Assertion/AssertionPluginManager.php">
     <MissingTemplateParam>
       <code><![CDATA[AssertionPluginManager]]></code>
@@ -17,9 +17,6 @@
     </UnusedClass>
   </file>
   <file src="src/Options/ModuleOptions.php">
-    <PossiblyInvalidArgument>
-      <code><![CDATA[$options]]></code>
-    </PossiblyInvalidArgument>
     <PossiblyUnusedMethod>
       <code><![CDATA[setAssertionManager]]></code>
       <code><![CDATA[setAssertionMap]]></code>
@@ -48,12 +45,6 @@
     <MixedArgument>
       <code><![CDATA[$moduleOptions->getRoleProvider()[InMemoryRoleProvider::class] ?? []]]></code>
     </MixedArgument>
-    <MixedAssignment>
-      <code><![CDATA[$moduleOptions]]></code>
-    </MixedAssignment>
-    <MixedMethodCall>
-      <code><![CDATA[getRoleProvider]]></code>
-    </MixedMethodCall>
   </file>
   <file src="src/Role/ObjectRepositoryRoleProviderFactory.php">
     <DeprecatedClass>
@@ -71,14 +62,12 @@
       <code><![CDATA[$options['role_name_property']]]></code>
     </MixedArgument>
     <MixedAssignment>
-      <code><![CDATA[$moduleOptions]]></code>
       <code><![CDATA[$objectManager]]></code>
       <code><![CDATA[$objectRepository]]></code>
       <code><![CDATA[$objectRepository]]></code>
     </MixedAssignment>
     <MixedMethodCall>
       <code><![CDATA[getRepository]]></code>
-      <code><![CDATA[getRoleProvider]]></code>
     </MixedMethodCall>
   </file>
   <file src="src/Role/RoleFactoryInterface.php">
@@ -103,11 +92,6 @@
     </PossiblyUnusedReturnValue>
   </file>
   <file src="src/Service/AuthorizationServiceFactory.php">
-    <MixedArgument>
-      <code><![CDATA[$container->get(AssertionPluginManagerInterface::class)]]></code>
-      <code><![CDATA[$container->get(Rbac::class)]]></code>
-      <code><![CDATA[$container->get(RoleServiceInterface::class)]]></code>
-    </MixedArgument>
     <MixedArgumentTypeCoercion>
       <code><![CDATA[$moduleOptions->getAssertionMap()]]></code>
     </MixedArgumentTypeCoercion>

@@ -43,7 +43,6 @@ final class RoleServiceFactory
      */
     public function __invoke(ContainerInterface $container): RoleService
     {
-        /** @var ModuleOptions $moduleOptions */
         $moduleOptions = $container->get(ModuleOptions::class);
 
         // Get the role provider from the options

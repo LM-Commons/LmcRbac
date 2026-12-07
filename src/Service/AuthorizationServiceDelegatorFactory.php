@@ -27,7 +27,6 @@ final class AuthorizationServiceDelegatorFactory
             throw new ServiceNotCreatedException("The service $name must implement 
             Laminas\Authorization\Service\AuthorizationServiceAwareInterface");
         }
-        /** @var AuthorizationServiceInterface $authorizationService */
         $authorizationService = $container->get(AuthorizationServiceInterface::class);
         $instance->setAuthorizationService($authorizationService);
         return $instance;
