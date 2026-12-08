@@ -2,6 +2,28 @@
 
 All notable changes to this project are documented in this file.
 
+## 2.5.1 - TBD
+
+### Added
+
+- Nothing.
+
+### Changed
+
+- Nothing.
+
+### Deprecated
+
+- Nothing.
+
+### Removed
+
+- Nothing.
+
+### Fixed
+
+- Nothing.
+
 ## [2.4.0](https://github.com/LM-Commons/LmcRbac/releases/tag/2.4.0) - 2026-04-21
 
 ##### Release Notes for [2.4.0](https://github.com/LM-Commons/LmcRbac/milestone/13)
