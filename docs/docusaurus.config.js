@@ -71,15 +71,10 @@ const config = {
           lastVersion: 'current',
           versions: {
             current: {
-              label: '2.3 (Latest)',
-            },
-            "2.2": {
-              banner: 'none',
-            },
-            "2.0": {
-              banner: 'none',
+              label: '2.x (Latest)',
             },
             "1.4": {
+              label: '1.x',
               banner: 'unmaintained',
             }
           },
@@ -140,9 +135,7 @@ const config = {
             type: "docsVersionDropdown",
             position: "right",
             versions: {
-              current: {label: '2.3 (Latest)'},
-              '2.2': {label: '2.2'},
-              '2.0': {label: '2.0'},
+              current: {label: '2.x (Latest)'},
               '1.4': {label: '1.x'},
             },
           },
