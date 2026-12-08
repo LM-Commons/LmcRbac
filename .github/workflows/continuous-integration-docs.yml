@@ -1,0 +1,12 @@
+name: Continuous Integration for docs
+
+on:
+  pull_request:
+    paths:
+      - 'docs/**'
+  push:
+    paths:
+      - 'docs/**'
+jobs:
+  ci:
+    uses: lm-commons/workflow-automation/.github/workflows/continuous-integration-docs.yml@1.x

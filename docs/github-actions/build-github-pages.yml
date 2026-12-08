@@ -1,0 +1,14 @@
+name: Build and Deploy to GitHub Pages
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - 'docs/**'
+  workflow_dispatch:
+
+
+jobs:
+  deploy:
+    use: lm-commons/workflow-automation/.github/workflows/build-github-pages.yml@1.x

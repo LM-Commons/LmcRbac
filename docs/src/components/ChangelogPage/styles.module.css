@@ -1,0 +1,22 @@
+/* Same layout rules as a docs page (theme-classic DocItem/Layout and DocItem/TOC/Mobile) */
+
+.content > *:first-child {
+  margin-top: 0;
+}
+
+@media (min-width: 997px) {
+  .contentCol {
+    max-width: 75% !important;
+  }
+
+  /* The collapsible TOC is for smaller screens only; it is server-rendered to avoid a flash */
+  .tocMobile {
+    display: none;
+  }
+}
+
+@media print {
+  .tocMobile {
+    display: none;
+  }
+}
