@@ -10,4 +10,4 @@ on:
 
 jobs:
   ci:
-    uses: laminas/workflow-continuous-integration/.github/workflows/continuous-integration.yml@1.x
+    uses: lm-commons/workflow-automation/.github/workflows/continuous-integration.yml@1.x
