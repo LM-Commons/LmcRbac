@@ -24,6 +24,40 @@ All notable changes to this project are documented in this file.
 
 - Nothing.
 
+## 2.5.0 - 2026-12-08
+
+##### Release Notes for [2.5.0](https://github.com/LM-Commons/LmcRbac/milestone/16)
+
+Feature release (minor)
+- Support for PHP 8.6
+
+##### 2.5.0
+
+- Total issues resolved: **2**
+- Total pull requests resolved: **6**
+- Total contributors: **1**
+
+###### Documentation
+
+ - [189: Added CHANGELOG file](https://github.com/LM-Commons/LmcRbac/pull/189) thanks to @visto9259
+ - [171: Improved documentation for Lmc\Rbac\Role\Doctrine\ObjectRepositoryRoleProvider](https://github.com/LM-Commons/LmcRbac/pull/171) thanks to @visto9259
+
+###### Enhancement
+
+ - [187: Added support for PHP 8.6](https://github.com/LM-Commons/LmcRbac/pull/187) thanks to @visto9259
+
+QA
+--
+
+ - [184: Fixed minor GH action schema issues in continuous-integration.yml](https://github.com/LM-Commons/LmcRbac/pull/184) thanks to @visto9259
+ - [183: Added dev dependency to phpunit 13](https://github.com/LM-Commons/LmcRbac/pull/183) thanks to @visto9259
+ - [182: Upgrade to psalm v7 and a few QA fixes](https://github.com/LM-Commons/LmcRbac/pull/182) thanks to @visto9259
+
+###### Dependencies
+
+ - [177: Add support for PHP 8.6](https://github.com/LM-Commons/LmcRbac/issues/177) thanks to @visto9259
+
+
 ## [2.4.0](https://github.com/LM-Commons/LmcRbac/releases/tag/2.4.0) - 2026-04-21
 
 ##### Release Notes for [2.4.0](https://github.com/LM-Commons/LmcRbac/milestone/13)
