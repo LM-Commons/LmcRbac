@@ -1,11 +1,11 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?><?xml-stylesheet type="text/xsl" href="atom.xsl"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://lm-commons.github.io/LmcRbac/blog</id>
-    <title>LmcRbac Blog</title>
+    <title>LMC RBAC Blog</title>
     <updated>2024-04-11T00:00:00.000Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <link rel="alternate" href="https://lm-commons.github.io/LmcRbac/blog"/>
-    <subtitle>LmcRbac Blog</subtitle>
+    <subtitle>LMC RBAC Blog</subtitle>
     <icon>https://lm-commons.github.io/LmcRbac/img/favicon.ico</icon>
     <entry>
         <title type="html"><![CDATA[New documentation]]></title>
@@ -14,7 +14,8 @@
         <updated>2024-04-11T00:00:00.000Z</updated>
         <summary type="html"><![CDATA[This the new documentation site dedicated to the LmcRbac module.]]></summary>
         <content type="html"><![CDATA[<p>This the new documentation site dedicated to the LmcRbac module.</p>
-<p>There are no changes to the code, just improvements in the documentation.</p>]]></content>
+<p>There are no changes to the code, just improvements in the documentation.</p>
+]]></content>
         <author>
             <name>Eric Richer</name>
             <uri>https://github.com/visto9259</uri>
